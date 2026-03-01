@@ -1,0 +1,19 @@
+resources:
+  jobs:
+    Codo_Run_hello_World:
+      name: Codo Run hello World
+      tasks:
+        - task_key: Codo_run_hello_World
+          notebook_task:
+            notebook_path: /Workspace/Deployment/dab_fundamentals/files/src/hello_world
+            base_parameters:
+              name: Codo
+            source: WORKSPACE
+          environment_key: Default
+      queue:
+        enabled: true
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "4"
+      performance_target: PERFORMANCE_OPTIMIZED
